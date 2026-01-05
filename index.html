@@ -4,11 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bolão da Turmada - Premium</title>
-    
+
+    <!-- Manifest PWA -->
+    <link rel="manifest" href="/metadata.json">
+
+    <!-- Cor do tema (Android / PWA) -->
+    <meta name="theme-color" content="#0f172a">
+
     <!-- Fontes do Google -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    
-    <!-- Importmap para ESM (mantido) -->
+
+    <!-- Importmap para ESM -->
     <script type="importmap">
     {
       "imports": {
@@ -21,13 +27,14 @@
       }
     }
     </script>
-    
-    <!-- CSS principal (globals.css está na raiz) -->
+
+    <!-- CSS principal -->
     <link rel="stylesheet" href="/globals.css">
 </head>
 <body>
     <div id="root"></div>
-    <!-- Script principal (index.tsx está na raiz) -->
+
+    <!-- Script principal -->
     <script type="module" src="/index.tsx"></script>
 </body>
 </html>
